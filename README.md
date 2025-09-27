@@ -1,0 +1,2 @@
+# newproject
+Basics python programming
